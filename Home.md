@@ -11,6 +11,10 @@ DLC: none required, The Republic to play as republics, African Portraits, Sunset
 # Features
 
 # Frequently Asked Questions
+
+### Why is the game crashing when I click "Single Player"?
+ Most likely because the mod hasn't been updated for the current version of CK2. Check to see if the version listed on the download link is the right one. If not, try the latest Github version.
+
 ### Which modules do I use?
 Always enable the main "After the End" module. The other modules should be enabled if you have the appropriate portrait DLC enabled.
 
